@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<h1 align="center">Hi 👋, I'm Alison Herculano</h1>
+<h1 align="center">I'm Alison Herculano</h1>
 
 <p align="justify">
 I hold a Bachelor's degree in Economics from the Federal University of Ceará (UFC) and I am currently pursuing an MBA in Data Science at the University of Fortaleza (UNIFOR).

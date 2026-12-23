@@ -2,8 +2,6 @@
 
 <h1 align="center">Hi 👋, I'm Alison Herculano</h1>
 
-# Hi, I'm Alison Herculano Ferreira! 👋
-
 <p align="justify">
 I hold a Bachelor's degree in Economics from the Federal University of Ceará (UFC) and I am currently pursuing an MBA in Data Science at the University of Fortaleza (UNIFOR).
 <br><br>
@@ -106,11 +104,11 @@ I have experience with academic data analysis, statistical modeling, exploratory
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <a href="https://github.com/SEU_USUARIO_GITHUB">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <a href="https://github.com/Alison-hf">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alison-hf&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   </a>
-  <a href="https://github.com/SEU_USUARIO_GITHUB">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&langs_count=8&theme=tokyonight"/>
+  <a href="https://github.com/Alison-hf">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alison-hf&layout=compact&langs_count=8&theme=tokyonight"/>
   </a>
 </div>
 
